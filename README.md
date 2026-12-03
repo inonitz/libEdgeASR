@@ -147,9 +147,19 @@ the output against `sentences.txt`. See `test/run_tests.txt` for the current tar
 
 ## Roadmap / TODO
 
-* Aggregated test runner (currently each model target runs individually)
-* Automatic testing matrix across architecture / OS / build type
-* SNR-gated or confidence-gated preprocessing (see the denoise finding in Benchmarks)
+- Aggregated test runner (currently each model target runs individually)
+- Automatic testing matrix across architecture / OS / build type
+- SNR-gated or confidence-gated preprocessing (see the denoise finding in Benchmarks)
+- GoogleTest monolithic test suite.
+  - [X] Not 10 different executable tests for 10 different models.
+- Proper performance counters.
+- Change AudioManager2 to capture-only. Use capture & playback separately on debug.
+- Parakeet audio chunking using a VAD to speed up inference.
+- update README.md in accordance with previous READMEs & Relevance of the current codebase.
+- Finish rewrite of Audio Capture Device inside vlmnvav/source/capture.cpp and migrate to sttserv.
+- Feature-branch for decoupled runtimes at build time.
+  - Instead of piling everything at runtime, compile only the backend you'd like to use (or templates???).
+
 
 <br></br>
 
